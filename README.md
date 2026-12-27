@@ -26,7 +26,7 @@ Un'applicazione desktop Windows per trasformare documenti cartacei in encicloped
 
 ## 📖 Panoramica
 
-**Optical Recognition Pro** è un'applicazione desktop **completamente offline** per Windows che trasforma fotografie di documenti cartacei in contenuti digitali strutturati, pronti per essere fruiti in Kiwix.
+**Optical Recognition Pro** è un'applicazione desktop **completamente offline** per Windows che trasforma fotografie di documenti cartacei in contenuti digitali strutturati in PDF, HTML, file di testo (TXT) e pronti per essere fruiti in Kiwix.
 
 Nato come strumento per la costruzione di enciclopedie personali offline (per dispositivi come Raspberry Pi o dispositivi mobili senza connessione), combina:
 
