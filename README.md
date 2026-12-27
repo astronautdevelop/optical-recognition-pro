@@ -306,10 +306,10 @@ argospm install translate-ru_en
 
 I modelli `.onnx` **non** sono versionati (sono esclusi via `.gitignore`). Scaricali nella cartella `assets/models/`:
 
-- `det.onnx` → [HuggingFace](https://huggingface.co/TUO_USERNAME/optical-recognition-pro-models/resolve/main/det.onnx)
+- `det.onnx` → [HuggingFace](https://huggingface.co/Astronautdesk/optical-recognition-pro-models/resolve/main/det.onnx)
 - `ppocrv6_medium_rec.onnx` → [nile-academy/pp-ocrv6-medium-onnx](https://huggingface.co/nile-academy/pp-ocrv6-medium-onnx)
-- `arabic_mobile_rec.onnx` → [HuggingFace](https://huggingface.co/TUO_USERNAME/optical-recognition-pro-models/resolve/main/arabic_mobile_rec.onnx)
-- `cyrillic_mobile_rec.onnx` → [HuggingFace](https://huggingface.co/TUO_USERNAME/optical-recognition-pro-models/resolve/main/cyrillic_mobile_rec.onnx)
+- `arabic_mobile_rec.onnx` → [HuggingFace](https://huggingface.co/Astronautdesk/optical-recognition-pro-models/resolve/main/arabic_mobile_rec.onnx)
+- `cyrillic_mobile_rec.onnx` → [HuggingFace](https://huggingface.co/Astronautdesk/optical-recognition-pro-models/resolve/main/cyrillic_mobile_rec.onnx)
 
 > ℹ️ Se non li scarichi, l'app li scaricherà al primo avvio dagli URL configurati in `lib/model_urls.dart`.
 
@@ -406,7 +406,7 @@ Contributi, issue e suggerimenti sono benvenuti!
 
 ### Segnalare un bug
 
-Apri una [issue](https://github.com/TUO_USERNAME/optical-recognition-pro/issues) con:
+Apri una [issue](https://github.com/astronautdevelop/optical-recognition-pro/issues) con:
 
 - Descrizione del problema
 - Passi per riprodurlo
@@ -415,7 +415,7 @@ Apri una [issue](https://github.com/TUO_USERNAME/optical-recognition-pro/issues)
 
 ### Proporre una funzionalità
 
-Apri una [discussion](https://github.com/TUO_USERNAME/optical-recognition-pro/discussions) o una issue con label `enhancement`.
+Apri una [discussion](https://github.com/astronautdevelop/optical-recognition-pro/discussions) o una issue con label `enhancement`.
 
 ### Sviluppo
 
@@ -455,9 +455,9 @@ Modelli `.onnx` redistribuiti per uso personale/educativo. Ogni modello mantiene
 
 ## 📞 Contatti
 
-- **Autore**: [TUO NOME](https://github.com/TUO_USERNAME)
-- **Issue**: [github.com/TUO_USERNAME/optical-recognition-pro/issues](https://github.com/TUO_USERNAME/optical-recognition-pro/issues)
-- **Releases**: [github.com/TUO_USERNAME/optical-recognition-pro/releases](https://github.com/TUO_USERNAME/optical-recognition-pro/releases)
+- **Autore**: [Astronaut](https://github.com/astronautdevelop)
+- **Issue**: [github.com/astronautdevelop/optical-recognition-pro/issues](https://github.com/astronautdevelop/optical-recognition-pro/issues)
+- **Releases**: [github.com/astronautdevelop/optical-recognition-pro/releases](https://github.com/astronautdevelop/optical-recognition-pro/releases)
 
 ---
 
