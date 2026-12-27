@@ -1,0 +1,7 @@
+{
+  "version": "1.0.1",
+  "build_number": "2",
+  "windows": {
+    "url": "https://github.com/astronautdevelop/optical-recognition-pro/releases/download/v1.0.1/OpticalRecognitionPro_Setup_1.0.1.exe"
+  }
+}

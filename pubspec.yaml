@@ -1,0 +1,43 @@
+name: optical_recognition_pro
+description: "Scansiona, traduce, riassume e crea ZIM per Kiwix."
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  pp_ocr: ^0.5.5
+  path: ^1.9.0
+  path_provider: ^2.1.0
+  ffi: ^2.1.0
+  file_picker: ^8.1.0
+  flutter_langdetect: ^0.0.2
+  google_fonts: ^6.2.1
+  desktop_drop: ^0.6.0
+  desktop_updater: ^2.3.3
+  package_info_plus: ^8.0.0
+  http: ^1.2.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+  flutter_launcher_icons: ^0.14.3
+
+flutter_launcher_icons:
+  windows:
+    generate: true
+    image_path: "assets/icons/app_icon.png"
+    icon_size: 256
+
+flutter:
+  uses-material-design: true
+
+  assets:
+  - assets/models/
+  - assets/tools/
+  - assets/dictionaries/
+  - assets/icons/

@@ -1,0 +1,7 @@
+# Parole personalizzate per WordSplitter.
+# Una parola per riga. I duplicati sono ignorati automaticamente.
+# Aggiungi qui le parole che il dizionario principale non riconosce.
+# Esempio:
+# bushcraft
+# sopravvivenza
+# kiwix
